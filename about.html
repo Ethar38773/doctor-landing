@@ -1,0 +1,1090 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عيادة مجمع رحمة الطبي - د. محمد عبد الفتاح</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.rtl.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+    <style>
+body {
+    font-family: 'Cairo', sans-serif;
+    background-color: #ffffff;
+    color: #333333;
+    overflow-x: hidden;
+}
+.main-logo {
+    max-height: 55px;
+    width: auto;
+    object-fit: contain;
+}
+.nav-link {
+    font-weight: 600;
+    color: #555555 !important;
+    margin: 0 10px;
+    transition: color 0.3s;
+}
+.nav-link:hover, .active-link {
+    color: #0084c7 !important;
+}
+.btn-gold {
+    background-color: #b38428;
+    color: #fff;
+    border: none;
+    font-weight: 600;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+.btn-gold:hover {
+    background-color: #946c1e;
+    color: #fff;
+    transform: translateY(-2px);
+}
+.btn-custom-blue {
+    background-color: #0084c7;
+    color: #fff;
+    border: none;
+    font-weight: 600;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+.btn-custom-blue:hover {
+    background-color: #00669b;
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+/* قسم عن الدكتور */
+.section-subtitle {
+    color: #b38428;
+    font-weight: 700;
+    font-size: 1.1rem;
+    display: inline-block;
+}
+.section-title {
+    font-weight: 800;
+    font-size: 2.5rem;
+    color: #111111;
+    line-height: 1.5;
+}
+.section-text {
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+.doctor-image-container {
+    background-color: #ebdcb9;
+    border-radius: 20px;
+    padding: 0;
+    display: inline-block;
+    overflow: hidden;
+    position: relative;
+    max-width: 100%;
+}
+.doctor-img {
+    display: block;
+    max-height: 450px;
+    width: auto;
+    object-fit: cover;
+}
+.stat-card {
+    background-color: #ffffff;
+    border: 1px solid #edf2f7;
+    border-radius: 16px;
+    height: 100%;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02);
+}
+.hover-arrow {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    width: 40px;
+    height: 40px;
+    background-color: #0084c7;
+    color: white;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transform: translateX(15px);
+    transition: all 0.3s ease;
+    font-size: 1.1rem;
+}
+
+/* عند تمرير الماوس أو النقر (Active) */
+.stat-card:hover, .stat-card:active {
+    border-color: #0084c7;
+    box-shadow: 0 15px 30px rgba(0, 132, 199, 0.15);
+    transform: translateY(-5px);
+}
+
+/* إحداث البلور للنصوص وتفتيح الخلفية عند الضغط لإبراز السهم والأرقام */
+.stat-card:hover .stat-desc,
+.stat-card:active .stat-desc {
+    filter: blur(0.5px);
+    opacity: 0.8;
+}
+
+.stat-card:hover .hover-arrow, 
+.stat-card:active .hover-arrow {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.stat-number {
+    color: #0084c7;
+    font-weight: 800;
+    font-size: 2.6rem;
+    margin-bottom: 5px;
+    transition: transform 0.3s ease;
+}
+.stat-card:hover .stat-number {
+    transform: scale(1.05);
+}
+
+.stat-title {
+    font-weight: 700;
+    font-size: 1.15rem;
+    color: #2d3748;
+}
+.stat-divider {
+    width: 100%;
+    border-top: 1px solid #e2e8f0;
+    margin: 15px 0;
+    opacity: 1;
+}
+.stat-desc {
+    font-size: 0.95rem;
+    line-height: 1.7;
+    transition: filter 0.3s ease, opacity 0.3s ease;
+}
+
+/* 🌟 تنسيق السكشن الجديد 🌟 */
+.bg-light-gradient {
+    background: linear-gradient(180deg, #ffffff 0%, #f7fafc 100%);
+}
+.clinic-banner-wrapper {
+    max-height: 500px;
+    border-radius: 24px !important;
+}
+.banner-img {
+    object-fit: cover;
+    max-height: 500px;
+}
+.section-title-blue {
+    color: #0084c7;
+    font-weight: 800;
+    font-size: 2.2rem;
+    line-height: 1.5;
+}
+.text-gold {
+    color: #b38428;
+}
+
+/* تصميم ركائز القيم (خبرتنا - رسالتنا - ليه دكتور محمد) */
+.value-item-box {
+    transition: transform 0.3s ease;
+}
+.value-item-box:hover {
+    transform: translateY(-5px);
+}
+.value-icon-box i {
+    color: #0084c7;
+    background-color: #edf7fd;
+    width: 65px;
+    height: 65px;
+    line-height: 65px;
+    border-radius: 50%;
+    display: inline-block;
+}
+.value-title {
+    font-weight: 700;
+    font-size: 1.3rem;
+    color: rgba(0, 131, 195, 1);
+}
+.value-desc {
+    font-size: 0.95rem;
+    line-height: 1.8;
+    color: rgba(0, 131, 195, 1);
+    
+}
+/* ==========================================
+   10. SECTION 3: SERVICES & WHY US
+   ========================================== */
+.services-section {
+    padding: 60px 0; 
+    background-color: #ffffff;
+}
+
+.services-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.services-header .section-tag {
+    color: var(--accent-yellow);
+    font-weight: 700;
+    font-size: 16px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.services-header .section-title {
+    font-size: 36px;
+    font-weight: 700;
+    color: #111111;
+}
+
+.services-grid {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto 60px auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.service-card {
+    background-color: #ffffff;
+    border: 1px solid #f2eff2;
+    border-radius: 16px;
+    padding: 35px 30px;
+    text-align: right;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.01);
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.service-card-content {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    transition: filter 0.4s ease, opacity 0.4s ease, transform 0.4s ease;
+}
+
+.service-hover-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 153, 255, 0.04);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.4s ease;
+    z-index: 5;
+}
+
+.service-hover-arrow {
+    width: 54px;
+    height: 54px;
+    background-color: #0099ff;
+    color: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    transform: scale(0.6) rotate(45deg);
+    transition: transform 0.4s ease;
+    box-shadow: 0 8px 20px rgba(0, 153, 255, 0.3);
+}
+
+.service-card:hover .service-card-content {
+    filter: blur(4px);
+    opacity: 0.6;
+    transform: scale(0.98);
+}
+
+.service-card:hover .service-hover-overlay {
+    opacity: 1;
+}
+
+.service-card:hover .service-hover-arrow {
+    transform: scale(1) rotate(0deg);
+}
+
+.service-top-row {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 15px;
+}
+
+.service-icon-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+}
+
+.service-icon-circle {
+    width: 54px;
+    height: 54px;
+    background-color: #0099ff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    font-size: 24px;
+}
+
+.service-num-under {
+    font-family: 'Urbanist', sans-serif;
+    color: #0099ff;
+    font-size: 13px;
+    font-weight: 600;
+    opacity: 0.8;
+    direction: ltr;
+}
+
+.service-card h3 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #111111;
+    margin-bottom: 12px;
+    margin-top: 10px;
+}
+
+.service-card p {
+    color: #666666;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* ========================================== */
+/* ستايل سكشن آراء الأمهات */
+/* ========================================== */
+.sec4-centered-header{
+    text-align: center;
+    margin-bottom: 50px;
+}
+.testimonials-grid {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.testimonial-card {
+    background-color: #fffaf5; 
+    border-radius: 16px;
+    padding: 30px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: right;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.01);
+}
+
+.testimonial-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.quote-circle {
+    width: 36px;
+    height: 36px;
+    background-color: #0099ff;
+    color: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    transform: scaleX(-1); 
+}
+
+/* تعديل لون النجوم لتصبح زرقاء بالكامل مثل الديزاين المرفق */
+.testimonial-stars {
+    color: #0099ff; 
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+.testimonial-text {
+    color: #555555; 
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.testimonial-user {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start; 
+    flex-direction: row; 
+    gap: 12px;
+}
+
+.testimonial-user span {
+    font-size: 14px;
+    font-weight: 700;
+    color: #111111;
+}
+
+.testimonial-user img {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+/* ==========================
+   Appointment Section
+========================== */
+
+.appointment-box{
+    background: linear-gradient(
+        180deg,
+        #11a0e5 0%,
+        #0088cf 100%
+    );
+
+    border-radius: 25px;
+    padding: 55px 30px;
+}
+
+.appointment-box h2{
+    font-size: 42px;
+    font-weight: 800;
+}
+
+.appointment-box p{
+    max-width: 700px;
+    margin: auto;
+    opacity: .95;
+    line-height: 1.9;
+}
+
+/* ==========================
+   Footer
+========================== */
+
+.footer-top{
+    background:#eef7fc;
+    border-radius:25px;
+    padding:40px;
+    height:100%;
+}
+
+.footer-top ul li{
+    margin-bottom:18px;
+}
+
+.footer-top ul li a{
+    text-decoration:none;
+    color:#555;
+    font-weight:600;
+    transition:.3s;
+}
+
+.footer-top ul li a:hover{
+    color:#0088cf;
+}
+
+.footer-top h3{
+    font-weight:800;
+    margin-bottom:10px;
+}
+
+.footer-top h5{
+    color:#0088cf;
+    font-size:18px;
+    margin-bottom:15px;
+}
+
+.footer-top p{
+    color:#555;
+    line-height:2;
+}
+
+.footer-logo-box{
+    background:#0088cf;
+    border-radius:25px;
+    min-height:320px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.social-section{
+    margin-top:25px;
+}
+
+.social-box{
+    height:110px;
+    background:#d6effd;
+    border-radius:20px;
+
+    color:#0088cf;
+    font-size:38px;
+
+    text-decoration:none;
+
+    transition:.3s;
+}
+
+.social-box:hover{
+    background:#0088cf;
+    color:#fff;
+    transform:translateY(-5px);
+}
+
+/* ==========================
+   Mobile
+========================== */
+
+@media(max-width:768px){
+
+    .appointment-box h2{
+        font-size:28px;
+    }
+
+    .footer-logo-box{
+        min-height:250px;
+    }
+
+    .footer-bottom{
+        flex-direction:column;
+        gap:10px;
+        text-align:center;
+    }
+
+    .social-box{
+        height:90px;
+        font-size:30px;
+    }
+}
+
+/* زر الواتساب العائم */
+.whatsapp-float {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background-color: #25d366;
+    color: #fff;
+    border-radius: 50%;
+    text-align: center;
+    font-size: 35px;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 2px 4px 15px rgba(0,0,0,0.15);
+    z-index: 1000;
+    text-decoration: none;
+    transition: transform 0.3s;
+}
+.whatsapp-float:hover {
+    transform: scale(1.1);
+    color: #fff;
+}
+.max-width-text {
+    max-width: 750px;
+    margin-bottom: 0;
+}
+
+/* التوافق المتجاوب مع الجوال */
+@media (max-width: 991.98px) {
+    .section-title, .section-title-blue {
+        font-size: 1.8rem;
+    }
+    .doctor-image-container {
+        margin-bottom: 25px;
+    }
+}
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white py-3 sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="home.html">
+                <img src="img/logo.png" alt="مجمع رحمة الطبي" class="main-logo" onerror="this.onerror=null; this.src='https://placehold.co/150x50?text=Logo+SVG';">
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link active-link" href="#">الرئيسية</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">عن الدكتور</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">خدماتنا</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">المدونة</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">تواصل معنا</a></li>
+                </ul>
+                <a href="https://calendar.google.com/" class="btn btn-gold px-4 py-2">حجز موعد</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="about-section py-5">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-7 order-2 order-lg-1">
+                    <span class="section-subtitle">عن الدكتور</span>
+                    <h1 class="section-title my-3">خبرة طبية متخصصة لرعاية طفلك منذ اليوم الأول</h1>
+                    <p class="section-text text-muted mb-4">
+                        يقدم د. محمد عبدالفتاح خدمات متكاملة في طب الأطفال وحديثي الولادة، مع خبرة تمتد لأكثر من 25 عامًا في تشخيص وعلاج الأمراض الشائعة والمزمنة للأطفال ومتابعة نموهم الصحي.
+                    </p>
+                    <a href="#" class="btn btn-custom-blue px-5 py-3 fs-5">حجز موعد</a>
+                </div>
+                <div class="col-lg-5 text-center order-1 order-lg-2">
+                    <div class="doctor-image-container">
+                        <img src="img/Rectangle 40125.png" alt="دكتور محمد عبد الفتاح" class="img-fluid doctor-img">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="stats-section pb-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="stat-card p-4 text-center">
+                        <div class="hover-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+                        <h2 class="stat-number" data-target="25" data-suffix="">+0</h2>
+                        <h4 class="stat-title">عامًا من الخبرة</h4>
+                        <hr class="stat-divider">
+                        <p class="stat-desc text-muted">خبرة ممتدة في تشخيص وعلاج أمراض الأطفال وحديثي الولادة، مع متابعة آلاف الحالات عبر مختلف المراحل العمرية.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="stat-card p-4 text-center">
+                        <div class="hover-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+                        <h2 class="stat-number" data-target="95" data-suffix="%">+0%</h2>
+                        <h4 class="stat-title">نسبة رضا أولياء الأمور</h4>
+                        <hr class="stat-divider">
+                        <p class="stat-desc text-muted">نحرص على تقديم تجربة طبية متميزة تجمع بين الخبرة العلمية والاهتمام الإنساني بكل طفل وأسرة.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="stat-card p-4 text-center">
+                        <div class="hover-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+                        <h2 class="stat-number" data-target="500" data-suffix="">+0</h2>
+                        <h4 class="stat-title">طفل تمت متابعته</h4>
+                        <hr class="stat-divider">
+                        <p class="stat-desc text-muted">رحلة طويلة من الثقة والرعاية الصحية ساهمت في متابعة نمو آلاف الأطفال بشكل آمن وصحي.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="clinic-values-section py-5 bg-light-gradient">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-12">
+                    <div class="clinic-banner-wrapper shadow-sm rounded-4 overflow-hidden">
+                        <img src="Rectangle 3 (1).png" alt="عيادة طب الأطفال" class="w-100 img-fluid banner-img">
+                    </div>
+                </div>
+            </div>
+
+            <div class="row mb-5">
+                <div class="col-12">
+                    <h2 class="section-title-blue mb-4">
+                        رعاية طبية متكاملة للأطفال وحديثي الولادة <span class="text-gold">مع دكتور محمد عبدالفتاح</span>
+                    </h2>
+                    
+                    <div class="d-md-flex align-items-center justify-content-between gap-4">
+                        <p class="section-text text-muted mb-3 mb-md-0 max-width-text">
+                            متابعة دقيقة لصحة طفلك من أول يوم ولادة وحتى مرحلة المراهقة، مع اهتمام خاص بالطمأنينة والتشخيص الدقيق.
+                        </p>
+                        <div class="flex-shrink-0">
+                            <a href="#" class="btn btn-gold px-5 py-3 fs-5 rounded-3">احجز الآن</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row g-4 text-center mt-3">
+                <div class="col-md-4">
+                    <div class="value-item-box p-3">
+                        <div class="value-icon-box mb-3 text-primary">
+                        </div>
+                        <img style=".value-icon-box{
+    display:flex;
+    justify-content:center;
+}" src="solar_test-tube-bold.svg" alt="">
+                        <h3 class="value-title mb-3">خبرتنا</h3>
+                        <p style="color: rgba(0, 131, 195, 1);"value-desc text-muted px-2">أكثر من 25 عام من الخبرة في مجال التحاليل الطبية، نخدم آلاف الحالات يومياً بدقة واحترافية.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="value-item-box p-3">
+                        <div class="value-icon-box mb-3 text-primary">
+                            <img style=".value-icon-box{
+    display:flex;
+    justify-content:center;
+}" src="fluent_target-arrow-20-filled.svg" alt="">
+                        </div>
+                        <h3 class="value-title mb-3">رسالتنا</h3>
+                        <p style="color: rgba(0, 131, 195, 1); class="value-desc text-muted px-2">أن يحصل كل طفل على الرعاية الطبية التي يستحقها منذ لحظاته الأولى، بما يضمن نمواً صحياً وحياة أفضل في المستقبل.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="value-item-box p-3">
+                        <div class="value-icon-box mb-3 text-primary">
+                             <img style=".value-icon-box{
+    display:flex;
+    justify-content:center;
+}" src="solar_star-bold-duotone.svg" alt="">
+                        </div>
+                        <h3 class="value-title mb-3">ليه دكتور محمد؟</h3>
+                        <p style="color: rgba(0, 131, 195, 1); class="value-desc text-muted px-2">تشخيص دقيق وخطة علاج واضحة تعتمد على أحدث المعايير الطبية العالمية لراحة طفلك.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- 3. سكشن الخدمات ولماذا نحن -->
+    <section class="services-section">
+        <div class="services-header">
+            <span class="section-tag">خدماتنا</span>
+            <h2 class="section-title">خدمات متخصصة لرعاية طفلك</h2>
+        </div>
+
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-hover-overlay">
+                    <div class="service-hover-arrow"><i class="fa-solid fa-arrow-left"></i></div>
+                </div>
+                <div class="service-card-content">
+                    <div class="service-top-row">
+                        <div class="service-icon-container">
+                            <div class="service-icon-circle"><i class="fa-solid fa-baby"></i></div>
+                            <span class="service-num-under">001/</span>
+                        </div>
+                    </div>
+                    <h3>متابعة حديثي الولادة</h3>
+                    <p>متابعة النمو الطبيعي للطفل بعد الولادة والكشف المبكر عن أي مشكلات صحية.</p>
+                </div>
+            </div>
+            <div class="service-card">
+                <div class="service-hover-overlay">
+                    <div class="service-hover-arrow"><i class="fa-solid fa-arrow-left"></i></div>
+                </div>
+                <div class="service-card-content">
+                    <div class="service-top-row">
+                        <div class="service-icon-container">
+                            <div class="service-icon-circle"><i class="fa-solid fa-baby"></i></div>
+                            <span class="service-num-under">002/</span>
+                        </div>
+                    </div>
+                    <h3>متابعة النمو والتطور</h3>
+                    <p>تقييم مستمر لمراحل النمو الجسدي والعقلي.</p>
+                </div>
+            </div>
+            <div class="service-card">
+                <div class="service-hover-overlay">
+                    <div class="service-hover-arrow"><i class="fa-solid fa-arrow-left"></i></div>
+                </div>
+                <div class="service-card-content">
+                    <div class="service-top-row">
+                        <div class="service-icon-container">
+                            <div class="service-icon-circle"><i class="fa-solid fa-baby"></i></div>
+                            <span class="service-num-under">003/</span>
+                        </div>
+                    </div>
+                    <h3>التطعيمات</h3>
+                    <p>متابعة جدول التطعيمات الأساسية والإضافية.</p>
+                </div>
+            </div>
+            <div class="service-card">
+                <div class="service-hover-overlay">
+                    <div class="service-hover-arrow"><i class="fa-solid fa-arrow-left"></i></div>
+                </div>
+                <div class="service-card-content">
+                    <div class="service-top-row">
+                        <div class="service-icon-container">
+                            <div class="service-icon-circle"><i class="fa-solid fa-baby"></i></div>
+                            <span class="service-num-under">004/</span>
+                        </div>
+                    </div>
+                    <h3>علاج أمراض الأطفال</h3>
+                    <p>تشخيص وعلاج الأمراض الشائعة والمزمنة للأطفال.</p>
+                </div>
+            </div>
+            <div class="service-card">
+                <div class="service-hover-overlay">
+                    <div class="service-hover-arrow"><i class="fa-solid fa-arrow-left"></i></div>
+                </div>
+                <div class="service-card-content">
+                    <div class="service-top-row">
+                        <div class="service-icon-container">
+                            <div class="service-icon-circle"><i class="fa-solid fa-baby"></i></div>
+                            <span class="service-num-under">005/</span>
+                        </div>
+                    </div>
+                    <h3>التغذية والرضاعة</h3>
+                    <p>إرشادات طبية لضمان نمو صحي وسليم.</p>
+                </div>
+            </div>
+            <div class="service-card">
+                <div class="service-hover-overlay">
+                    <div class="service-hover-arrow"><i class="fa-solid fa-arrow-left"></i></div>
+                </div>
+                <div class="service-card-content">
+                    <div class="service-top-row">
+                        <div class="service-icon-container">
+                            <div class="service-icon-circle"><i class="fa-solid fa-baby"></i></div>
+                            <span class="service-num-under">006/</span>
+                        </div>
+                    </div>
+                    <h3>استشارات الأطفال اونلاين</h3>
+                    <p>متابعة طبية متخصصة لجميع المراحل العمرية اونلاين بحجز مسبق.</p>
+                </div>
+            </div>
+        </div>
+
+    <div class="sec4-centered-header">
+            <h2 class="sec4-tag"><span style="color: #b38428;">آراء الأمهات</span> عن د. محمد عبدالفتاح</h2>
+            <p class="sec4-subtitle">تجارب حقيقية من أولياء الأمور مع متابعة الأطفال وحديثي الولادة داخل العيادة.</p>
+        </div>
+
+        <!-- السكشن الأخير المطلوب: النجوم باللون الأزرق تماماً كالتصميم -->
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <div class="testimonial-top">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <div class="quote-circle"><i class="fa-solid fa-quote-right"></i></div>
+                </div>
+                <p class="testimonial-text">
+                    افضل دكتور اطفال في المنصورة بجد انقذنا والحمدلله كان سبب في علاج ابني من الصفرا
+                </p>
+                <div class="testimonial-user">
+                    <img src="img/user1.jpg" alt="ام أحمد">
+                    <span>ام أحمد</span>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-top">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <div class="quote-circle"><i class="fa-solid fa-quote-right"></i></div>
+                </div>
+                <p class="testimonial-text">
+                    دكتور ممتاز ماشاء الله عليه ومريح في الكلام بيسمع الام ربنا يكرمه دايما يارب
+                </p>
+                <div class="testimonial-user">
+                    <img src="img/user1.jpg" alt="ام ايمان">
+                    <span>ام ايمان</span>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-top">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <div class="quote-circle"><i class="fa-solid fa-quote-right"></i></div>
+                </div>
+                <p class="testimonial-text">
+                    دكتور محمد ربنا يحفظه خلوق جدا و مستمع جيد و بتاخد وقتك في الكشف باستفاضه و تبقي ماشي مرتاح
+                </p>
+                <div class="testimonial-user">
+                    <img src="img/user1.jpg" alt="ام ياسين">
+                    <span>ام ياسين</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ==========================
+    BOOK APPOINTMENT
+=========================== -->
+<section class="container my-5">
+    <div class="appointment-box text-center text-white position-relative overflow-hidden">
+
+        <h2 class="fw-bold mb-3">احجز موعد لطفلك الآن</h2>
+
+        <p class="mb-4">
+            احصل على استشارة طبية متخصصة ومتابعة دقيقة لصحة طفلك مع أفضل
+            دكتور أطفال وحديثي الولادة بالمنصورة
+        </p>
+
+        <div class="d-flex justify-content-center gap-3 flex-wrap">
+            <a href="https://wa.me/201033928245" class="btn btn-dark rounded-pill px-5 py-2">
+                اتصل بنا
+            </a>
+
+            <a href="https://wa.me/201033928245" class="btn btn-outline-light rounded-pill px-5 py-2">
+                واتساب
+            </a>
+        </div>
+
+    </div>
+</section>
+
+<!-- ==========================
+    FOOTER
+=========================== -->
+<footer class="container mb-5">
+
+    <div class="row g-4 align-items-stretch">
+
+        <!-- Logo -->
+        <div class="col-lg-4">
+            <div class="footer-logo-box">
+
+                <img src="img/logo.png"
+                     class="img-fluid"
+                     style="max-width:230px;"
+                     alt="logo">
+
+            </div>
+        </div>
+
+        <!-- Content -->
+        <div class="col-lg-8">
+
+            <div class="footer-top">
+
+                <div class="row">
+
+                    <div class="col-md-4">
+                        <ul class="list-unstyled mb-0">
+                            <li><a href="#">الرئيسية</a></li>
+                            <li><a href="about.html">عن الدكتور</a></li>
+                            <li><a href="servs.html">خدماتنا</a></li>
+                            <li><a href="blog.html">مكتبة الفيديوهات</a></li>
+                            <li><a href="contact.html">تواصل معنا</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="col-md-8 text-center text-md-end">
+
+                        <h3>د. محمد عبدالفتاح</h3>
+
+                        <h5>
+                            استشاري الأطفال وحديثي الولادة
+                        </h5>
+
+                        <p>
+                            يقدم خدمات تشخيص وعلاج أمراض الأطفال،
+                            متابعة حديثي الولادة، متابعة النمو والتغذية،
+                            التطعيمات والاستشارات الطبية المتخصصة للأطفال،
+                            مع خبرة تتجاوز 25 عاماً في تقديم رعاية صحية
+                            متكاملة للأطفال وحديثي الولادة.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="footer-bottom mt-4 pt-4 border-top d-flex justify-content-between align-items-center">
+
+                    <span>
+                        تم التطوير والإدارة بواسطة
+                        <strong>COMMA</strong>
+                    </span>
+
+                    <span>
+                        Copyright © 2026
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Social -->
+    <div class="row g-4 social-section">
+
+        <div class="col-6 col-md-3">
+            <a href="https://wa.me/201033928245" class="social-box d-flex align-items-center justify-content-center">
+                <i class="fa-brands fa-whatsapp"></i>
+            </a>
+        </div>
+
+        <div class="col-6 col-md-3">
+            <a href="#" class="social-box d-flex align-items-center justify-content-center">
+                <i class="fa-brands fa-tiktok"></i>
+            </a>
+        </div>
+
+        <div class="col-6 col-md-3">
+            <a href="https://www.instagram.com/dr.mohamedabdelfataah?igsh=MXFhYTd0aHJoZnpyeQ==" class="social-box d-flex align-items-center justify-content-center">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+        </div>
+
+        <div class="col-6 col-md-3">
+            <a href="https://www.facebook.com/share/18nZbh1mAA/" class="social-box d-flex align-items-center justify-content-center">
+                <i class="fa-brands fa-facebook-f"></i>
+            </a>
+        </div>
+
+    </div>
+
+</footer>
+
+    <a href="https://wa.me/yournumber" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+    const counters = document.querySelectorAll('.stat-number');
+    
+    counters.forEach(counter => {
+        const target = parseInt(counter.getAttribute('data-target'), 10);
+        const suffix = counter.getAttribute('data-suffix') || "";
+        let count = 0;
+        
+        // تحديد السرعة والخطوة بناءً على حجم الرقم المُراد الوصول إليه
+        const duration = 2000; // العداد يستغرق ثانيتين لينتهي بالكامل
+        const frameRate = 1000 / 60; // 60 إطار في الثانية للنعومة
+        const totalFrames = Math.round(duration / frameRate);
+        const increment = target / totalFrames;
+        
+        let frame = 0;
+        
+        const animate = () => {
+            frame++;
+            count += increment;
+            
+            if (frame < totalFrames) {
+                counter.innerText = `+${Math.floor(count)}${suffix}`;
+                requestAnimationFrame(animate);
+            } else {
+                counter.innerText = `+${target}${suffix}`;
+            }
+        };
+        
+        animate();
+    });
+});
+    </script>
+    
+    <script src="main.js"></script>
+</body>
+</html>

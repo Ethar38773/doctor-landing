@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عيادة مجمع رحمة الطبي - د. محمد عبد الفتاح</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.rtl.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+    <style>
+body {
+    font-family: 'Cairo', sans-serif;
+    background-color: #ffffff;
+    color: #333333;
+    overflow-x: hidden;
+}
+.main-logo {
+    max-height: 55px;
+    width: auto;
+    object-fit: contain;
+}
+.nav-link {
+    font-weight: 600;
+    color: #555555 !important;
+    margin: 0 10px;
+    transition: color 0.3s;
+}
+.nav-link:hover, .active-link {
+    color: #0084c7 !important;
+}
+.btn-gold {
+    background-color: #b38428;
+    color: #fff;
+    border: none;
+    font-weight: 600;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+.btn-gold:hover {
+    background-color: #946c1e;
+    color: #fff;
+    transform: translateY(-2px);
+}
+.btn-custom-blue {
+    background-color: #0084c7;
+    color: #fff;
+    border: none;
+    font-weight: 600;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+.btn-custom-blue:hover {
+    background-color: #00669b;
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+.section-header{
+    padding: 30px 20px;
+    max-width: 850px;
+    margin: auto;
+    margin-bottom: 15px;
+}
+
+.section-header h2{
+    font-size:42px;
+    font-weight:800;
+    margin-bottom:20px;
+}
+
+.section-header p{
+    font-size:22px;
+    line-height:1.8;
+    color:#555;
+}
+/* تصميم ركائز القيم (خبرتنا - رسالتنا - ليه دكتور محمد) */
+.value-item-box {
+    transition: transform 0.3s ease;
+}
+.value-item-box:hover {
+    transform: translateY(-5px);
+}
+.value-icon-box i {
+    color: #0084c7;
+    background-color: #edf7fd;
+    width: 65px;
+    height: 65px;
+    line-height: 65px;
+    border-radius: 50%;
+    display: inline-block;
+}
+.value-title {
+    font-weight: 700;
+    font-size: 1.3rem;
+    color: rgba(0, 131, 195, 1);
+}
+.value-desc {
+    font-size: 0.95rem;
+    line-height: 1.8;
+    color: rgba(0, 131, 195, 1);
+    
+}
+
+
+/* ==========================================
+   12. CONTACT & BOOKING 
+   ========================================== */
+.contact-booking-section {
+    padding: 60px 0;
+    background-color: #ffffff;
+}
+
+.contact-booking-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex; 
+    gap: 40px;
+    align-items: stretch; 
+}
+
+.booking-form-card {
+    flex: 1.1;
+    background-color: #cbeeff;
+    border-radius: 24px;
+    padding: 40px;
+    text-align: right;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.booking-form-card h3 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #111111;
+    margin-bottom: 25px;
+}
+
+.contact-info-side {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: right;
+}
+
+.contact-info-side h2 {
+    color: #0099ff;
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.contact-details {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #555555;
+    font-size: 14px;
+}
+
+.contact-item i {
+    color: #333333;
+    font-size: 16px;
+}
+
+.map-wrapper {
+    width: 100%;
+    flex: 1; 
+    min-height: 280px;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+}
+
+.map-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.form-group {
+    margin-bottom: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-size: 13px;
+    color: #333333;
+    font-weight: 600;
+}
+
+.form-group input, .form-group select {
+    width: 100%;
+    padding: 12px 16px;
+    border-radius: 10px;
+    border: none;
+    background-color: #ffffff;
+    font-family: 'Cairo', sans-serif;
+    font-size: 14px;
+    color: #333333;
+    outline: none;
+}
+
+.form-group input::placeholder {
+    color: #aaaaaa;
+}
+
+.btn-submit-booking {
+    width: 100%;
+    background-color: #008cdb;
+    color: #ffffff;
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    font-family: 'Cairo', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 10px;
+}
+
+.btn-submit-booking:hover {
+    background-color: #0077b6;
+}
+
+
+.social-box:hover{
+    background:#0088cf;
+    color:#fff;
+    transform:translateY(-5px);
+}
+
+@media (max-width: 991.98px) {
+    .section-title, .section-title-blue {
+        font-size: 1.8rem;
+    }
+    .doctor-image-container {
+        margin-bottom: 25px;
+    }
+    .appointment-box h2{
+        font-size:28px;
+    }
+    .footer-logo-box{
+        min-height:250px;
+    }
+    .footer-bottom{
+        flex-direction:column;
+        gap:10px;
+        text-align:center;
+    }
+    .social-box{
+        height:90px;
+        font-size:30px;
+    }
+    .services-scroll, .testimonials-grid, .blog-grid {
+        display: flex !important;
+        flex-wrap: nowrap !important;
+        overflow-x: auto !important;
+        overflow-y: hidden !important;
+        width: 100% !important;
+        max-width: none !important;
+        gap: 20px !important;
+        padding: 15px 5px !important;
+        scroll-snap-type: x mandatory;
+        -webkit-overflow-scrolling: touch;
+    }
+    .services-scroll::-webkit-scrollbar, 
+    .testimonials-grid::-webkit-scrollbar, 
+    .blog-grid::-webkit-scrollbar {
+        display: none;
+    }
+    .services-scroll > .service-card,
+    .testimonials-grid > .testimonial-card,
+    .blog-grid > .blog-card {
+        flex: 0 0 85% !important;
+        min-width: 290px !important;
+        max-width: 340px !important;
+        scroll-snap-align: start;
+    }
+}
+
+/* تصميم ركائز القيم (خبرتنا - رسالتنا - ليه دكتور محمد) */
+.value-item-box {
+    transition: transform 0.3s ease;
+}
+.value-item-box:hover {
+    transform: translateY(-5px);
+}
+.value-icon-box i {
+    color: #0084c7;
+    background-color: #edf7fd;
+    width: 65px;
+    height: 65px;
+    line-height: 65px;
+    border-radius: 50%;
+    display: inline-block;
+}
+.value-title {
+    font-weight: 700;
+    font-size: 1.3rem;
+    color: rgba(0, 131, 195, 1);
+}
+.value-desc {
+    font-size: 0.95rem;
+    line-height: 1.8;
+    color: rgba(0, 131, 195, 1);
+    
+}
+/* ==========================
+   Footer
+========================== */
+
+.footer-top{
+    background:#eef7fc;
+    border-radius:25px;
+    padding:40px;
+    height:100%;
+}
+
+.footer-top ul li{
+    margin-bottom:18px;
+}
+
+.footer-top ul li a{
+    text-decoration:none;
+    color:#555;
+    font-weight:600;
+    transition:.3s;
+}
+
+.footer-top ul li a:hover{
+    color:#0088cf;
+}
+
+.footer-top h3{
+    font-weight:800;
+    margin-bottom:10px;
+}
+
+.footer-top h5{
+    color:#0088cf;
+    font-size:18px;
+    margin-bottom:15px;
+}
+
+.footer-top p{
+    color:#555;
+    line-height:2;
+}
+
+.footer-logo-box{
+    background:#0088cf;
+    border-radius:25px;
+    min-height:320px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.social-section{
+    margin-top:25px;
+}
+
+.social-box{
+    height:110px;
+    background:#d6effd;
+    border-radius:20px;
+
+    color:#0088cf;
+    font-size:38px;
+
+    text-decoration:none;
+
+    transition:.3s;
+}
+
+.social-box:hover{
+    background:#0088cf;
+    color:#fff;
+    transform:translateY(-5px);
+}
+
+/* زر الواتساب العائم */
+.whatsapp-float {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background-color: #25d366;
+    color: #fff;
+    border-radius: 50%;
+    text-align: center;
+    font-size: 35px;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 2px 4px 15px rgba(0,0,0,0.15);
+    z-index: 1000;
+    text-decoration: none;
+    transition: transform 0.3s;
+}
+.whatsapp-float:hover {
+    transform: scale(1.1);
+    color: #fff;
+}
+.max-width-text {
+    max-width: 750px;
+    margin-bottom: 0;
+}
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white py-3 sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="home.html">
+                <img src="img/logo.png" alt="مجمع رحمة الطبي" class="main-logo" onerror="this.onerror=null; this.src='https://placehold.co/150x50?text=Logo+SVG';">
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link active-link" href="#">الرئيسية</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">عن الدكتور</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">خدماتنا</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">المدونة</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">تواصل معنا</a></li>
+                </ul>
+                <a href="https://calendar.google.com/" class="btn btn-gold px-4 py-2">حجز موعد</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+
+        <div class="section-header text-center">
+            <h2> نحن هنا لمساعدتك في أي وقت</h2>
+            <p>
+يمكنك التواصل مع عيادة د. محمد عبدالفتاح – استشاري الأطفال وحديثي الولادة للحصول على استشارة طبية أو حجز موعد لطفلك بكل سهولة.        </div>
+        
+    <!-- 5. سكشن تواصل معنا وحجز الموعد -->
+    <section class="contact-booking-section">
+        <div class="contact-booking-container">
+            
+            <div class="booking-form-card">
+                <h3>حجز موعد</h3>
+                <form action="#" method="POST">
+                    <div class="form-group">
+                        <label>الاسم</label>
+                        <input type="text" placeholder="الاسم بالكامل" required>
+                    </div>
+                    <div class="form-group">
+                        <label>اختر الخدمة</label>
+                        <select required>
+                            <option value="" disabled selected>Select a Doctor</option>
+                            <option value="1">متابعة حديثي الولادة</option>
+                            <option value="2">علاج أمراض الأطفال</option>
+                            <option value="3">استشارة أونلاين</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>رقم الهاتف</label>
+                        <input type="tel" placeholder="رقم الهاتف" required>
+                    </div>
+                    <div class="form-group">
+                        <label>التاريخ</label>
+                        <input type="date" required>
+                    </div>
+                    <div class="form-group">
+                        <label>الوقت</label>
+                        <input type="time" required>
+                    </div>
+                    <button type="submit" class="btn-submit-booking">احجز موعد الآن</button>
+                </form>
+            </div>
+
+            <div class="contact-info-side">
+                <div>
+                    <h2>تواصل معنا</h2>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span>المنصورة : شارع المحطة الدولية(الأتوبيس القديم)</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fa-solid fa-phone"></i>
+                            <span>+20 10 33928245</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="map-wrapper">
+                    <a href="https://maps.app.goo.gl/WYesS1hn9oYGMjX3A?g_st=aw">
+                    <img src="img/Rectangle.png" alt="خريطة الموقع">
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+            <div class="row g-4 text-center mt-3">
+                <div class="col-md-4">
+                    <div class="value-item-box p-3">
+                        <div class="value-icon-box mb-3 text-primary">
+                        </div>
+                        <img style=".value-icon-box{display:flex;background-color: #0099ff;justify-content:center;}" 
+                    src="solar_phone-bold-duotone.svg" alt="">
+                        <h3 class="value-title mb-3">اتصل بنا</h3>
+                        <p style="color: rgba(0, 131, 195, 1);"value-desc text-muted px-2">
+                            <a href="">+20 10 33928245</a>
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="value-item-box p-3">
+                        <div class="value-icon-box mb-3 text-primary">
+                            <img style=".value-icon-box{
+                                color: rgba(0, 131, 195, 1);
+    display:flex;
+    justify-content:center;
+}" src="tdesign_location-filled.svg" alt="">
+                        </div>
+                        <h3 class="value-title mb-3">أماكنا</h3>
+                        <p style="color: rgba(0, 131, 195, 1); class="value-desc text-muted px-2">
+                            شارع المحطة الدولية(الاتوبيس القديم- المنصورة)
+                            .</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="value-item-box p-3">
+                        <div class="value-icon-box mb-3 text-primary">
+                             <img style=".value-icon-box{
+                             color: rgba(0, 131, 195, 1);
+    display:flex;
+    justify-content:center;
+}" 
+src="mingcute_whatsapp-fill.svg" alt="">
+                        </div>
+                        <h3 class="value-title mb-3">تواصل معنا على الواتساب</h3>
+                        <p style="color: rgba(0, 131, 195, 1); class="value-desc text-muted px-2">
+                            <a href="ttps://wa.me/201033928245">+20 10 33928245</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    <!-- ==========================
+        FOOTER
+    =========================== -->
+    <footer class="container mb-5">
+        <div class="row g-4 align-items-stretch">
+            <div class="col-lg-4">
+                <div class="footer-logo-box">
+                    <img src="img/logo.png" class="img-fluid" style="max-width:230px;" alt="logo">
+                </div>
+            </div>
+
+            <div class="col-lg-8">
+                <div class="footer-top">
+                    <div class="row">
+                        <div class="col-md-4">
+                            <ul class="list-unstyled mb-0">
+                                <li><a href="#">الرئيسية</a></li>
+                                <li><a href="about.html">عن الدكتور</a></li>
+                                <li><a href="servs.html">خدماتنا</a></li>
+                                <li><a href="blog.html">مكتبة الفيديوهات</a></li>
+                                <li><a href="contact.html">تواصل معنا</a></li>
+                            </ul>
+                        </div>
+                        <div class="col-md-8 text-center text-md-end">
+                            <h3>د. محمد عبدالفتاح</h3>
+                            <h5>استشاري الأطفال وحديثي الولادة</h5>
+                            <p>
+                                يقدم خدمات تشخيص وعلاج أمراض الأطفال،
+                                متابعة حديثي الولادة، متابعة النمو والتغذية،
+                                التطعيمات والاستشارات الطبية المتخصصة للأطفال،
+                                مع خبرة تتجاوز 25 عاماً في تقديم رعاية صحية
+                                متكاملة للأطفال وحديثي الولادة.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="footer-bottom mt-4 pt-4 border-top d-flex justify-content-between align-items-center">
+                        <span>تم التطوير والإدارة بواسطة <strong>COMMA</strong></span>
+                        <span>Copyright © 2026</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row g-4 social-section">
+            <div class="col-6 col-md-3">
+                <a href="https://wa.me/201033928245" class="social-box d-flex align-items-center justify-content-center">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+            </div>
+            <div class="col-6 col-md-3">
+                <a href="#" class="social-box d-flex align-items-center justify-content-center">
+                    <i class="fa-brands fa-tiktok"></i>
+                </a>
+            </div>
+            <div class="col-6 col-md-3">
+                <a href="https://www.instagram.com/dr.mohamedabdelfataah?igsh=MXFhYTd0aHJoZnpyeQ==" class="social-box d-flex align-items-center justify-content-center">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+            </div>
+            <div class="col-6 col-md-3">
+                <a href="https://www.facebook.com/share/18nZbh1mAA/" class="social-box d-flex align-items-center justify-content-center">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/yournumber" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+document.addEventListener("DOMContentLoaded", function () {
+    const slider = document.querySelector('.services-scroll');
+    if (!slider) return;
+
+    let scrollAmount = 0;
+    let autoScrollInterval;
+
+    function startAutoScroll() {
+        // إذا كانت الشاشة أصغر من 992px (موبايل وتابلت) لا تقم بتشغيل السكرول التلقائي
+        if (window.innerWidth < 992) {
+            if (autoScrollInterval) clearInterval(autoScrollInterval);
+            return;
+        }
+
+        // تشغيل السكرول التلقائي للشاشات الكبيرة فقط
+        if (!autoScrollInterval) {
+            autoScrollInterval = setInterval(() => {
+                if (scrollAmount >= slider.scrollWidth - slider.clientWidth) {
+                    scrollAmount = 0;
+                } else {
+                    scrollAmount += 1;
+                }
+                slider.scrollLeft = scrollAmount;
+            }, 25);
+        }
+    }
+
+    // تشغيل الفحص عند تحميل الصفحة وعند تغيير حجم الشاشة
+    startAutoScroll();
+    window.addEventListener('resize', startAutoScroll);
+});
+</script>
+    <script src="main.js"></script>
+</body>
+</html>
